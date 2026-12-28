@@ -7,7 +7,7 @@ I build backend systems with .NET and ship them end to end with React. I also st
 
 I study Computer Engineering at Recep Tayyip Erdoğan University in Rize, Türkiye, and I speak Turkish, English (C1) and Arabic (C1).
 
-[Website](https://www.nezirerdogan.com/en) · [LinkedIn](https://www.linkedin.com/in/nezirerdogann) · [Stack Overflow](https://stackoverflow.com/users/28404558)
+[Website](https://www.nezirerdogan.com/en) · [LinkedIn](https://www.linkedin.com/in/nezirerdogann)
 
 ## Now
 
@@ -24,13 +24,35 @@ I study Computer Engineering at Recep Tayyip Erdoğan University in Rize, Türki
 
 ## Projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **Smart Campus**<br>[Backend](https://github.com/esradoan/SmartCampus-Enterprise-Backend) · [Frontend](https://github.com/esradoan/SmartCampus-Modern-UI) | University management system with role-based access, QR and GPS attendance, live notifications and PDF/Excel reports. Team project; I was a backend developer and also worked on the React interface. | .NET 8, EF Core, MySQL, SignalR, React, Docker |
-| **Passport and Visa Tracker**<br>Private coursework | Tamper-resistant C++ application. I wrote the check that stops unapproved programs from using the key vault library, the SBOM generator and vulnerability scan, and the Windows and Linux CI. Team of four. | C++, OpenSSL 3, SQLite, SoftHSM2, GoogleTest |
-| **Legal Case Tracker**<br>[C++](https://github.com/NezirErdogan/cen207-2025-2026-70-nezir-erdogan-cpp) · [Java](https://github.com/NezirErdogan/cen207-2025-2026-70-nezir-erdogan-java) | Case management on data structures written from scratch: B+ tree, hash table, heap, graph and XOR linked list. Built in two languages to compare speed and memory use. | C++, Java, CMake, GoogleTest |
-| **LockeSense**<br>[Code](https://github.com/vhamzab/LockeSense-IoT-Tabanli-Akilli-Kilit-Sistemi) | Locks a Windows PC when its user walks away with their ESP32 beacon. I built the Python service, which locks when the signal is lost. Team of four. | ESP32, MQTT, Python |
-| **Team Task Board**<br>[API](https://github.com/NezirErdogan/ekip-gorev-api) · [Frontend](https://github.com/NezirErdogan/ekip-gorev-panosu) | Two separate apps for tracking a small team's tasks: a REST API with status rules, change history and workload reports, and a keyboard-friendly board. | .NET 10, EF Core, SQLite, React, TypeScript |
+### Smart Campus
+
+University management system with role-based access, QR and GPS attendance, live notifications and PDF/Excel reports. Team project; I was a backend developer and also worked on the React interface.
+
+[Backend](https://github.com/esradoan/SmartCampus-Enterprise-Backend) · [Frontend](https://github.com/esradoan/SmartCampus-Modern-UI) · *.NET 8, EF Core, MySQL, SignalR, React, Docker*
+
+### Passport and Visa Tracker
+
+Tamper-resistant C++ application. I wrote the check that stops unapproved programs from using the key vault library, the SBOM generator and vulnerability scan, and the Windows and Linux CI. Team of four.
+
+Private coursework · *C++, OpenSSL 3, SQLite, SoftHSM2, GoogleTest*
+
+### Legal Case Tracker
+
+Case management on data structures written from scratch: B+ tree, hash table, heap, graph and XOR linked list. Built in two languages to compare speed and memory use.
+
+[C++](https://github.com/NezirErdogan/cen207-2025-2026-70-nezir-erdogan-cpp) · [Java](https://github.com/NezirErdogan/cen207-2025-2026-70-nezir-erdogan-java) · *C++, Java, CMake, GoogleTest*
+
+### LockeSense
+
+Locks a Windows PC when its user walks away with their ESP32 beacon. I built the Python service, which locks when the signal is lost. Team of four.
+
+[Code](https://github.com/vhamzab/LockeSense-IoT-Tabanli-Akilli-Kilit-Sistemi) · *ESP32, MQTT, Python*
+
+### Team Task Board
+
+Two separate apps for tracking a small team's tasks: a REST API with status rules, change history and workload reports, and a keyboard-friendly board.
+
+[API](https://github.com/NezirErdogan/ekip-gorev-api) · [Frontend](https://github.com/NezirErdogan/ekip-gorev-panosu) · *.NET 10, EF Core, SQLite, React, TypeScript*
 
 ## Skills
 
