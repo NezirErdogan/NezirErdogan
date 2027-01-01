@@ -48,12 +48,6 @@ Locks a Windows PC when its user walks away with their ESP32 beacon. I built the
 
 [Code](https://github.com/vhamzab/LockeSense-IoT-Tabanli-Akilli-Kilit-Sistemi) · *ESP32, MQTT, Python*
 
-### Team Task Board
-
-Two separate apps for tracking a small team's tasks: a REST API with status rules, change history and workload reports, and a keyboard-friendly board.
-
-[API](https://github.com/NezirErdogan/ekip-gorev-api) · [Frontend](https://github.com/NezirErdogan/ekip-gorev-panosu) · *.NET 10, EF Core, SQLite, React, TypeScript*
-
 ## Skills
 
 | | |
